@@ -22,6 +22,7 @@ Write your script as plain text, mark the pace, pauses and emphasis, and play it
 - [How timing works](#how-timing-works)
 - [Editing timings and rehearsing](#editing-timings-and-rehearsing)
 - [Settings](#settings)
+- [Install it and use it offline](#install-it-and-use-it-offline)
 - [Running your own copy](#running-your-own-copy)
 - [Files in this repository](#files-in-this-repository)
 - [Privacy](#privacy)
@@ -181,6 +182,17 @@ The complete format specification, including rules for other tools that read or 
 
 The preview wraps lines the same way the prompter will at the current window size.
 
+## Install it and use it offline
+
+csPrompter is a Progressive Web App, so you can install it like a regular program:
+
+- **Chrome or Edge (Windows, Linux, macOS, Chromebook, Android):** open the site and choose **Install** from the address bar or the browser menu.
+- **iPhone or iPad (Safari):** tap **Share → Add to Home Screen**.
+
+After your first visit, csPrompter works **with no internet connection**, which is handy in a hall, studio or on location with poor wifi. The app, its icons and the example scripts are saved on your device. Any script you open by link (`?file=…`) is saved too, the first time it loads. When you're online, csPrompter always fetches the newest version; if the connection fails or takes longer than 4 seconds, it uses the saved copy.
+
+Your own scripts live in the browser either way. Use **Download** to keep a file.
+
 ---
 
 ## Running your own copy
@@ -221,7 +233,8 @@ Put `.prompt.md` files next to `index.html` (or in a sub-folder) and open `index
 | `media/` | Demo video and thumbnail |
 | `assets/` | Logo and app icons (SVG and PNG) |
 | `favicon.ico` | Browser-tab icon (16, 32, 48 and 64 px) |
-| `site.webmanifest` | Lets phones and tablets add csPrompter to the home screen |
+| `site.webmanifest` | Makes csPrompter installable as an app |
+| `sw.js` | Service worker: keeps a copy on your device so it runs offline |
 | `.nojekyll` | Tells GitHub Pages to serve files as they are |
 | `LICENSE` | MIT License |
 

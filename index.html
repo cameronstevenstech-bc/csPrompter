@@ -977,6 +977,11 @@ $('#fullStage').addEventListener('wheel', e => {
 }, { passive: false });
 
 /* ---- boot ---- */
+/* ---- offline support (service worker; only over http/https) ---- */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
+
 (async function boot() {
   const q = new URLSearchParams(location.search).get('file');
   if (q) {
