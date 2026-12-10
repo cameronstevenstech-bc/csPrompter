@@ -1,4 +1,6 @@
-# >cs_ csPrompter
+<p align="center"><img src="assets/logo.png" alt="csPrompter logo" width="520"></p>
+
+# csPrompter
 
 **A free, open-source teleprompter that runs in your browser.**
 Write your script as plain text, mark the pace, pauses and emphasis, and play it back at exactly the timing you planned.
@@ -217,6 +219,9 @@ Put `.prompt.md` files next to `index.html` (or in a sub-folder) and open `index
 | `sample.prompt.md` | Example script showing every feature |
 | `examples/tell-tale-heart.prompt.md` | Opening of Poe's *The Tell-Tale Heart* (1843, public domain), annotated for reading aloud |
 | `media/` | Demo video and thumbnail |
+| `assets/` | Logo and app icons (SVG and PNG) |
+| `favicon.ico` | Browser-tab icon (16, 32, 48 and 64 px) |
+| `site.webmanifest` | Lets phones and tablets add csPrompter to the home screen |
 | `.nojekyll` | Tells GitHub Pages to serve files as they are |
 | `LICENSE` | MIT License |
 

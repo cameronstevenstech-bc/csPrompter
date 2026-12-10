@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" width="520" height="128">
+  <title>csPrompter</title>
+  <rect width="520" height="128" rx="20" fill="#0e1316"/>
+  <g transform="translate(24 24) scale(1.25)">
+    <rect x="1" y="1" width="62" height="62" rx="14" fill="#151c21" stroke="#2c3a44" stroke-width="2"/>
+    <rect x="15" y="10" width="34" height="4" rx="2" fill="#e6ebef" opacity=".28"/>
+    <rect x="15" y="18" width="26" height="4" rx="2" fill="#e6ebef" opacity=".28"/>
+    <rect x="3" y="27" width="58" height="14" fill="#7fd1a8" opacity=".2"/>
+    <path d="M3 29.5 L8.5 34 L3 38.5 Z" fill="#7fd1a8"/>
+    <path d="M61 29.5 L55.5 34 L61 38.5 Z" fill="#7fd1a8"/>
+    <path d="M14 29.5 L20 34 L14 38.5" fill="none" stroke="#7fd1a8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24" y="31.5" width="26" height="5" rx="2.5" fill="#ffffff"/>
+    <rect x="15" y="46" width="34" height="4" rx="2" fill="#e6ebef" opacity=".85"/>
+    <rect x="15" y="54" width="22" height="4" rx="2" fill="#e6ebef" opacity=".85"/>
+  </g>
+  <text x="128" y="74" font-family="'DejaVu Sans Mono','Cascadia Mono',Menlo,Consolas,monospace" font-weight="700" font-size="46" fill="#e6ebef"><tspan fill="#7fd1a8">&gt;</tspan>cs<tspan fill="#7fd1a8">_</tspan>prompter</text>
+  <text x="130" y="102" font-family="Inter,'Segoe UI',Roboto,Ubuntu,sans-serif" font-size="17" fill="#8b9aa6" letter-spacing=".5">browser teleprompter · csTechnologies</text>
+</svg>
